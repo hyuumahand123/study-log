@@ -8,16 +8,16 @@ Webエンジニアになるための、毎日の学習の記録です。
 
 ## これまでの合計
 
-- 期間: 2026-11-26 〜 2026-12-30
-- 学習した日: 28日
-- 解いた演習: 374問
-- おえたレッスン: 55個
+- 期間: 2026-11-26 〜 2026-12-31
+- 学習した日: 29日
+- 解いた演習: 402問
+- おえたレッスン: 59個
 
 | コース | おえたレッスン |
 |---|---|
 | Ruby | 17個 |
+| Ruby on Rails | 14個 |
 | SQL | 10個 |
-| Ruby on Rails | 10個 |
 | Git | 8個 |
 | Command Line | 6個 |
 | HTML/CSS | 4個 |
@@ -26,6 +26,7 @@ Webエンジニアになるための、毎日の学習の記録です。
 
 | 日付 | 解いた演習 | やった所 | おえたレッスン |
 |---|---|---|---|
+| [2026-12-31(木)](log/2026-12.md) | 28問 | Ruby on Rails「ユーザー機能（登録・編集）」 5問<br>Ruby on Rails「画像アップロードとActive Storage」 5問<br>Ruby on Rails「セッションと認証」 9問<br>Ruby on Rails「認可とアクセス制御」 5問<br>そのほか 4問 | 4個 |
 | [2026-12-30(水)](log/2026-12.md) | 36問 | Ruby on Rails「投稿の作成と詳細表示」 4問<br>Ruby on Rails「投稿の削除とflashメッセージ」 5問<br>Ruby on Rails「resourcesとRESTfulルーティング」 6問<br>Ruby on Rails「投稿の編集と更新」 7問<br>Ruby on Rails「バリデーション」 8問<br>Ruby on Rails「ユーザー機能（一覧・詳細）」 5問<br>Ruby on Rails「ユーザー機能（登録・編集）」 1問 | 6個 |
 | [2026-12-29(火)](log/2026-12.md) | 29問 | HTML/CSS「Flexboxで要素を並べよう」 9問<br>そのほか 1問<br>Ruby on Rails「ビューとインスタンス変数」 6問<br>Ruby on Rails「モデルとマイグレーション」 9問<br>Ruby on Rails「投稿の作成と詳細表示」 4問 | 3個 |
 | [2026-12-28(月)](log/2026-12.md) | 14問 | HTML/CSS「CSSで見た目を変えよう」 7問<br>HTML/CSS「ページの骨格と複数ページのサイト」 7問 | 2個 |
