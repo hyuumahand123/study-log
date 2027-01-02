@@ -26,7 +26,7 @@ Webエンジニアになるための、毎日の学習の記録です。
 
 | 日付 | 解いた演習 | やった所 | おえたレッスン |
 |---|---|---|---|
-| [2027-01-01(金)](log/2027-01.md) | 8問 | Ruby on Rails「投稿とユーザーの関連付け」 1問<br>Ruby on Rails「投稿者の表示と本人チェック」 5問<br>そのほか 2問 | 2個 |
+| [2027-01-01(金)](log/2027-01.md) | 8問 | Ruby on Rails「投稿とユーザーの関連付け」 1問<br>Ruby on Rails「投稿者の表示と本人チェック」 5問<br>Ruby on Rails「いいね機能とネストしたリソース」 2問 | 2個 |
 | [2026-12-31(木)](log/2026-12.md) | 28問 | Ruby on Rails「ユーザー機能（登録・編集）」 5問<br>Ruby on Rails「画像アップロードとActive Storage」 5問<br>Ruby on Rails「セッションと認証」 9問<br>Ruby on Rails「認可とアクセス制御」 5問<br>Ruby on Rails「投稿とユーザーの関連付け」 4問 | 4個 |
 | [2026-12-30(水)](log/2026-12.md) | 36問 | Ruby on Rails「投稿の作成と詳細表示」 4問<br>Ruby on Rails「投稿の削除とflashメッセージ」 5問<br>Ruby on Rails「resourcesとRESTfulルーティング」 6問<br>Ruby on Rails「投稿の編集と更新」 7問<br>Ruby on Rails「バリデーション」 8問<br>Ruby on Rails「ユーザー機能（一覧・詳細）」 5問<br>Ruby on Rails「ユーザー機能（登録・編集）」 1問 | 6個 |
 | [2026-12-29(火)](log/2026-12.md) | 29問 | HTML/CSS「Flexboxで要素を並べよう」 9問<br>そのほか 1問<br>Ruby on Rails「ビューとインスタンス変数」 6問<br>Ruby on Rails「モデルとマイグレーション」 9問<br>Ruby on Rails「投稿の作成と詳細表示」 4問 | 3個 |
